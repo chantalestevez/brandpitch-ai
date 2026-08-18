@@ -1,0 +1,13 @@
+.git
+.env*
+.vercel
+node_modules
+dist
+
+# Product documents and migration archives are not runtime assets.
+*.docx
+*.pdf
+~$*
+BRANDPITCH_MARKETING_LAUNCH_PLAN.md
+build_pricing_report.py
+migration-archive

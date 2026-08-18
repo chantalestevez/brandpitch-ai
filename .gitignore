@@ -29,5 +29,7 @@ dist-ssr
 *.sw?
 
 .env
+.vercel
 base44/.app.jsonc
 migration-archive/base44-records.json
+.env*

@@ -1,0 +1,66 @@
+{
+  "name": "SentEmail",
+  "type": "object",
+  "properties": {
+    "email_id": {
+      "type": "string",
+      "description": "ID of the linked SavedEmail record"
+    },
+    "brand_name": {
+      "type": "string",
+      "description": "Name of the brand pitched"
+    },
+    "recipient_email": {
+      "type": "string",
+      "description": "Email address of the brand contact"
+    },
+    "email_subject": {
+      "type": "string",
+      "description": "Email subject line"
+    },
+    "email_body": {
+      "type": "string",
+      "description": "Email body content"
+    },
+    "tone": {
+      "type": "string",
+      "enum": [
+        "friendly",
+        "professional",
+        "luxury"
+      ],
+      "default": "friendly"
+    },
+    "creator_name": {
+      "type": "string"
+    },
+    "creator_niche": {
+      "type": "string"
+    },
+    "campaign_idea": {
+      "type": "string"
+    },
+    "delivery_status": {
+      "type": "string",
+      "enum": [
+        "sent",
+        "failed"
+      ],
+      "default": "sent",
+      "description": "Delivery status of the email"
+    },
+    "attachments": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "description": "List of attached files"
+    }
+  },
+  "required": [
+    "brand_name",
+    "email_subject",
+    "email_body",
+    "recipient_email"
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "name": "CreatorProfile",
+  "type": "object",
+  "properties": {
+    "first_name": {
+      "type": "string",
+      "description": "Creator's first name"
+    },
+    "last_name": {
+      "type": "string",
+      "description": "Creator's last name"
+    },
+    "niche": {
+      "type": "string",
+      "description": "Creator's content niche"
+    },
+    "audience_description": {
+      "type": "string"
+    },
+    "location": {
+      "type": "string"
+    },
+    "instagram": {
+      "type": "string"
+    },
+    "tiktok": {
+      "type": "string"
+    },
+    "youtube": {
+      "type": "string"
+    },
+    "twitter": {
+      "type": "string"
+    },
+    "website": {
+      "type": "string"
+    },
+    "contact_email": {
+      "type": "string",
+      "description": "Email for signature"
+    },
+    "phone": {
+      "type": "string",
+      "description": "Phone number for signature"
+    },
+    "signature": {
+      "type": "string",
+      "description": "Custom email signature appended to outreach emails"
+    }
+  },
+  "required": [
+    "first_name",
+    "niche"
+  ]
+}

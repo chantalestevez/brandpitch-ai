@@ -1,0 +1,43 @@
+{
+  "name": "Template",
+  "type": "object",
+  "properties": {
+    "name": {
+      "type": "string",
+      "description": "Template name"
+    },
+    "subject": {
+      "type": "string",
+      "description": "Email subject line"
+    },
+    "body": {
+      "type": "string",
+      "description": "Email body content"
+    },
+    "tone": {
+      "type": "string",
+      "enum": [
+        "friendly",
+        "professional",
+        "luxury"
+      ],
+      "default": "friendly"
+    },
+    "campaign_idea": {
+      "type": "string",
+      "description": "Optional campaign idea used when generating"
+    },
+    "attachments": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "description": "Attached files (name, url, size, type)"
+    }
+  },
+  "required": [
+    "name",
+    "subject",
+    "body"
+  ]
+}

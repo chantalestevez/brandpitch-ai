@@ -1,0 +1,55 @@
+{
+  "name": "SavedEmail",
+  "type": "object",
+  "properties": {
+    "brand_name": {
+      "type": "string",
+      "description": "Name of the brand pitched"
+    },
+    "recipient_email": {
+      "type": "string",
+      "description": "Recipient email address for the pitch"
+    },
+    "campaign_idea": {
+      "type": "string",
+      "description": "Optional campaign idea"
+    },
+    "tone": {
+      "type": "string",
+      "enum": [
+        "friendly",
+        "professional",
+        "luxury"
+      ],
+      "default": "friendly",
+      "description": "Tone of the generated email"
+    },
+    "email_subject": {
+      "type": "string",
+      "description": "Generated email subject line"
+    },
+    "email_body": {
+      "type": "string",
+      "description": "Generated email body content"
+    },
+    "creator_name": {
+      "type": "string",
+      "description": "Creator name at time of generation"
+    },
+    "creator_niche": {
+      "type": "string",
+      "description": "Creator niche at time of generation"
+    },
+    "attachments": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      },
+      "description": "Attached files (name, url, size, type)"
+    }
+  },
+  "required": [
+    "brand_name",
+    "email_body"
+  ]
+}
